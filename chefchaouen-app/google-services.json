@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "674669950559",
+    "project_id": "chefchaouen-app",
+    "storage_bucket": "chefchaouen-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674669950559:android:8315617830ac67457dcdea",
+        "android_client_info": {
+          "package_name": "com.chefef432.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "674669950559-9kdkji6cv78el1qc9b537hlhjq1u48cs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuAjBnccWhA6ipNXwV-R6opptNUagO4Ls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "674669950559-9kdkji6cv78el1qc9b537hlhjq1u48cs.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674669950559:android:ef29ff6d0cb946187dcdea",
+        "android_client_info": {
+          "package_name": "com.example.chefchaoun_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "674669950559-9kdkji6cv78el1qc9b537hlhjq1u48cs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuAjBnccWhA6ipNXwV-R6opptNUagO4Ls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "674669950559-9kdkji6cv78el1qc9b537hlhjq1u48cs.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
